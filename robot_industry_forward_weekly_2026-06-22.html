@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>机器人行业前瞻周报 2026-06-22</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #667085;
+      --line: #d8e1ea;
+      --bg: #f5f7fb;
+      --paper: #ffffff;
+      --blue: #2454ff;
+      --teal: #078a93;
+      --green: #1f9d55;
+      --orange: #df7b24;
+      --red: #c2413d;
+      --purple: #7048e8;
+      --slate: #263445;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: #155eef; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .page {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 36px 24px 60px;
+    }
+    .hero {
+      min-height: 360px;
+      display: grid;
+      grid-template-columns: 1.35fr .9fr;
+      gap: 24px;
+      align-items: center;
+      padding: 40px;
+      border-radius: 8px;
+      background:
+        radial-gradient(circle at 78% 30%, rgba(30, 168, 190, .55), transparent 28%),
+        linear-gradient(135deg, #101827 0%, #1f3557 54%, #0b7285 100%);
+      color: white;
+      overflow: hidden;
+      position: relative;
+    }
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: 36px;
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .hero p {
+      max-width: 720px;
+      color: rgba(255,255,255,.86);
+      font-size: 16px;
+      margin: 0;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 10px;
+      border-radius: 999px;
+      color: rgba(255,255,255,.9);
+      background: rgba(255,255,255,.14);
+      font-size: 13px;
+    }
+    .hero-art {
+      min-height: 240px;
+      position: relative;
+    }
+    .bot {
+      position: absolute;
+      right: 44px;
+      top: 28px;
+      width: 170px;
+      height: 230px;
+    }
+    .bot .head {
+      width: 86px;
+      height: 58px;
+      margin: 0 auto 12px;
+      border-radius: 26px 26px 18px 18px;
+      background: rgba(255,255,255,.94);
+      position: relative;
+      box-shadow: 0 12px 30px rgba(0,0,0,.25);
+    }
+    .bot .head:before,
+    .bot .head:after {
+      content: "";
+      position: absolute;
+      top: 25px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #101827;
+    }
+    .bot .head:before { left: 25px; }
+    .bot .head:after { right: 25px; }
+    .bot .body {
+      width: 112px;
+      height: 128px;
+      margin: 0 auto;
+      border-radius: 28px 28px 22px 22px;
+      background: rgba(255,255,255,.88);
+      position: relative;
+      box-shadow: 0 18px 36px rgba(0,0,0,.25);
+    }
+    .bot .body:before,
+    .bot .body:after {
+      content: "";
+      width: 26px;
+      height: 94px;
+      border-radius: 20px;
+      background: rgba(255,255,255,.74);
+      position: absolute;
+      top: 14px;
+    }
+    .bot .body:before { left: -34px; transform: rotate(13deg); }
+    .bot .body:after { right: -34px; transform: rotate(-13deg); }
+    .orbit {
+      position: absolute;
+      inset: 10px 0 0 auto;
+      width: 300px;
+      height: 220px;
+      border: 1px solid rgba(255,255,255,.32);
+      border-radius: 50%;
+      transform: rotate(-18deg);
+    }
+    h2 {
+      margin: 34px 0 14px;
+      font-size: 24px;
+      line-height: 1.3;
+      letter-spacing: 0;
+    }
+    h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      letter-spacing: 0;
+    }
+    .section {
+      margin-top: 20px;
+      padding: 24px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .metric {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfdff;
+    }
+    .metric strong {
+      display: block;
+      font-size: 27px;
+      line-height: 1.2;
+      color: var(--blue);
+    }
+    .metric span {
+      display: block;
+      margin-top: 6px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .lead {
+      font-size: 17px;
+      color: #344054;
+    }
+    .note {
+      margin: 14px 0;
+      padding: 12px 14px;
+      border-left: 4px solid var(--orange);
+      border-radius: 4px;
+      background: #fff7ed;
+      color: #633a10;
+    }
+    .trend-card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: white;
+    }
+    .trend-head {
+      display: grid;
+      grid-template-columns: 86px 1fr;
+      gap: 14px;
+      align-items: center;
+      min-height: 128px;
+      color: white;
+      padding: 18px;
+    }
+    .t1 { background: linear-gradient(135deg, #12333f, #078a93); }
+    .t2 { background: linear-gradient(135deg, #1f3557, #2454ff); }
+    .t3 { background: linear-gradient(135deg, #263445, #1f9d55); }
+    .t4 { background: linear-gradient(135deg, #33285a, #7048e8); }
+    .t5 { background: linear-gradient(135deg, #482b18, #df7b24); }
+    .t6 { background: linear-gradient(135deg, #4b1d22, #c2413d); }
+    .icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 18px;
+      background: rgba(255,255,255,.2);
+      position: relative;
+      border: 1px solid rgba(255,255,255,.3);
+    }
+    .icon.gear:before {
+      content: "";
+      position: absolute;
+      inset: 16px;
+      border: 9px solid white;
+      border-radius: 50%;
+      opacity: .9;
+    }
+    .icon.store:before {
+      content: "";
+      position: absolute;
+      left: 14px;
+      top: 18px;
+      width: 44px;
+      height: 36px;
+      background: white;
+      border-radius: 4px;
+    }
+    .icon.store:after {
+      content: "";
+      position: absolute;
+      left: 10px;
+      top: 12px;
+      width: 52px;
+      height: 14px;
+      background: rgba(255,255,255,.75);
+      border-radius: 8px 8px 2px 2px;
+    }
+    .icon.capital:before {
+      content: "$";
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      font-size: 42px;
+      font-weight: 850;
+      color: white;
+    }
+    .icon.brain:before {
+      content: "";
+      position: absolute;
+      left: 16px;
+      top: 18px;
+      width: 40px;
+      height: 34px;
+      border-radius: 50% 50% 45% 45%;
+      border: 8px solid white;
+      opacity: .92;
+    }
+    .icon.event:before,
+    .icon.event:after {
+      content: "";
+      position: absolute;
+      background: white;
+      border-radius: 999px;
+    }
+    .icon.event:before { width: 48px; height: 10px; left: 12px; top: 22px; }
+    .icon.event:after { width: 48px; height: 10px; left: 12px; top: 42px; }
+    .icon.work:before {
+      content: "";
+      position: absolute;
+      left: 17px;
+      top: 20px;
+      width: 38px;
+      height: 32px;
+      border: 8px solid white;
+      border-radius: 5px;
+    }
+    .icon.work:after {
+      content: "";
+      position: absolute;
+      left: 27px;
+      top: 14px;
+      width: 18px;
+      height: 12px;
+      border: 6px solid white;
+      border-bottom: 0;
+      border-radius: 8px 8px 0 0;
+    }
+    .trend-body {
+      padding: 18px;
+    }
+    .tag {
+      display: inline-block;
+      margin-right: 6px;
+      margin-bottom: 6px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      color: white;
+      background: var(--blue);
+      font-size: 12px;
+      font-weight: 750;
+    }
+    .tag.green { background: var(--green); }
+    .tag.orange { background: var(--orange); }
+    .tag.purple { background: var(--purple); }
+    .tag.red { background: var(--red); }
+    .tag.teal { background: var(--teal); }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th, td {
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #eef3f8;
+      color: #344054;
+      font-weight: 780;
+    }
+    .roadmap {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .road {
+      min-height: 136px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      background: #fbfdff;
+      position: relative;
+    }
+    .road:before {
+      content: "";
+      display: block;
+      width: 34px;
+      height: 5px;
+      border-radius: 999px;
+      background: var(--blue);
+      margin-bottom: 12px;
+    }
+    .muted { color: var(--muted); }
+    .sources li { margin-bottom: 7px; }
+    @media (max-width: 880px) {
+      .hero, .grid-3, .grid-2, .roadmap { grid-template-columns: 1fr; }
+      .hero { padding: 28px 22px; }
+      .hero h1 { font-size: 29px; }
+      .hero-art { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div>
+        <h1>机器人行业前瞻周报</h1>
+        <p>基于 2026年6月15日-6月22日 高关注科技媒体、财经媒体、机器人相关公开信息与近期研究论文整理。重点不是罗列新闻，而是判断机器人行业接下来会往哪里走。</p>
+        <div class="meta">
+          <span class="pill">周期：2026.06.15-2026.06.22</span>
+          <span class="pill">信源：WSJ / FT / The Verge / Business Insider / Tom's Hardware / arXiv 等</span>
+          <span class="pill">主题：Physical AI / 人形机器人 / 服务机器人 / 世界模型</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit"></div>
+        <div class="bot"><div class="head"></div><div class="body"></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>核心判断</h2>
+      <p class="lead">最近一周的行业信号显示，机器人产业正在从“证明机器人能动”进入“证明机器人能在真实场景创造价值”的阶段。媒体关注点开始从炫技动作转向任务能力、场景部署、商业化收入、训练数据和社会影响。</p>
+      <div class="grid-3">
+        <div class="metric"><strong>6条</strong><span>本周可提炼出的前瞻趋势</span></div>
+        <div class="metric"><strong>3类</strong><span>最热落地方向：零售服务、城市运营、工业/物流</span></div>
+        <div class="metric"><strong>1个变化</strong><span>“人形”不再是唯一答案，任务适配成为新叙事</span></div>
+      </div>
+      <div class="note">给众擎新媒体的直接启发：未来内容不要只讲机器人“会什么动作”，还要讲“为什么这个动作在真实任务里有用”。一个可复用公式是：场景痛点 → 机器人能力 → 真实效果 → 安全边界。</div>
+    </section>
+
+    <section class="section">
+      <h2>六大前瞻趋势</h2>
+      <div class="grid-2">
+        <article class="trend-card">
+          <div class="trend-head t1">
+            <div class="icon gear"></div>
+            <div>
+              <h3>1. 机器人形态从“像人”转向“能干活”</h3>
+              <p>代表信号：Genesis AI 发布 Eno，主动弱化传统人形外观。</p>
+            </div>
+          </div>
+          <div class="trend-body">
+            <p><span class="tag teal">产品形态</span><span class="tag purple">差异化</span></p>
+            <p>The Verge 与 Business Insider 本周报道 Genesis AI 的 Eno。它有双臂和类人手部能力，但使用轮式底盘、弱化头部和双腿，强调能耗、安全、任务效率，而不是拟人外观。</p>
+            <ul>
+              <li><strong>前瞻意义：</strong>未来机器人不会只有“完整人形”一种路线，轮式双臂、移动操作平台、半人形服务机器人会更快进入商业场景。</li>
+              <li><strong>对人形公司的挑战：</strong>必须回答“为什么一定要长得像人”。答案应落在适配人类空间、工具、交互和复杂地形。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="trend-card">
+          <div class="trend-head t2">
+            <div class="icon store"></div>
+            <div>
+              <h3>2. 服务机器人进入“微型真实商业场景”</h3>
+              <p>代表信号：Galbot 机器人便利店在香港被报道。</p>
+            </div>
+          </div>
+          <div class="trend-body">
+            <p><span class="tag green">零售服务</span><span class="tag orange">场景验证</span></p>
+            <p>本周高关注报道提到，香港红磡将推出由 Galbot Xiao Gai 值守的 24 小时便利店，机器人承担取货、补货、结账等任务，并被寄望提升区域人流。</p>
+            <ul>
+              <li><strong>前瞻意义：</strong>便利店、展厅、酒店、商场导览会成为机器人从实验室走向大众的第一批窗口。</li>
+              <li><strong>运营价值：</strong>这类场景天然有故事性，适合做“机器人第一天上班”“机器人店员能否应对高峰”等连续短视频。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="trend-card">
+          <div class="trend-head t3">
+            <div class="icon capital"></div>
+            <div>
+              <h3>3. 资本市场开始奖励部署规模和收入</h3>
+              <p>代表信号：WSJ 报道 Coowa 酷哇准备赴港 IPO。</p>
+            </div>
+          </div>
+          <div class="trend-body">
+            <p><span class="tag green">商业化</span><span class="tag red">IPO</span></p>
+            <p>WSJ 本周报道，SoftBank 支持的 Coowa 酷哇准备香港上市，报道提到其估值超过 30 亿美元、最近一轮融资超过 6 亿美元、机器人部署超过 1 万台、2025年收入超过 10 亿元人民币。</p>
+            <ul>
+              <li><strong>前瞻意义：</strong>机器人公司会从“发布会估值”进入“部署数、收入、客户留存、运营数据”竞争。</li>
+              <li><strong>内容启发：</strong>行业传播应加入商业闭环：谁在用、用了多久、替代/辅助了什么流程、效率如何。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="trend-card">
+          <div class="trend-head t4">
+            <div class="icon brain"></div>
+            <div>
+              <h3>4. 机器人自学习与世界模型成为研发前沿</h3>
+              <p>代表信号：Nvidia ENPIRE 报道与多篇 arXiv 新论文。</p>
+            </div>
+          </div>
+          <div class="trend-body">
+            <p><span class="tag purple">Physical AI</span><span class="tag teal">世界模型</span></p>
+            <p>Tom's Hardware 本周报道 Nvidia ENPIRE 框架，展示机器人通过试错学习安装 GPU、整理金属针脚、操作扎带。同期 arXiv 出现 Kairos、HALOMI、HumanoidArena、VENOM 等与 Physical AI、世界模型、全身控制相关的新论文。</p>
+            <ul>
+              <li><strong>前瞻意义：</strong>机器人研发正在从手写规则和单任务训练，转向“机器人自己试、自己改、跨本体迁移”。</li>
+              <li><strong>关键瓶颈：</strong>真实数据成本、仿真到现实差距、算力延迟、安全验证，仍会决定落地速度。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="trend-card">
+          <div class="trend-head t5">
+            <div class="icon event"></div>
+            <div>
+              <h3>5. 公共事件成为机器人能力展示场</h3>
+              <p>代表信号：机器人划龙舟等文化场景获得国际报道。</p>
+            </div>
+          </div>
+          <div class="trend-body">
+            <p><span class="tag orange">公众传播</span><span class="tag green">文化科技</span></p>
+            <p>本周有国际媒体报道中国机器人参与端午划龙舟展示，重点不在单个机器人公司，而在机器人进入有节奏、协同、文化符号的公共场景。</p>
+            <ul>
+              <li><strong>前瞻意义：</strong>机器人体育、节庆、演出、赛事会继续成为大众理解具身智能的入口。</li>
+              <li><strong>营销启发：</strong>科技传播最容易出圈的形式，是把高难动作放进大众熟悉的文化场景中。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="trend-card">
+          <div class="trend-head t6">
+            <div class="icon work"></div>
+            <div>
+              <h3>6. 自动化就业影响会成为行业舆论主线</h3>
+              <p>代表信号：FT 报道京东谈配送岗位将被机器人替代。</p>
+            </div>
+          </div>
+          <div class="trend-body">
+            <p><span class="tag red">社会影响</span><span class="tag orange">岗位转型</span></p>
+            <p>FT 本周报道，京东负责人称 70 万配送员岗位“迟早”会被机器人替代，同时京东与学校合作，为快递员转向机器人维护等岗位做培训。</p>
+            <ul>
+              <li><strong>前瞻意义：</strong>机器人越接近真实劳动场景，越需要同时回应效率、就业、安全、再培训和社会保障。</li>
+              <li><strong>传播提醒：</strong>品牌内容应避免单纯使用“替代人类”叙事，更稳妥的表达是“辅助危险、重复、高强度工作”。</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>未来 3-12 个月观察路线图</h2>
+      <div class="roadmap">
+        <div class="road">
+          <h3>1-3个月</h3>
+          <p>关注 Coowa、宇树、智元等中国机器人公司的上市/融资节奏，以及是否披露更细的部署数据。</p>
+        </div>
+        <div class="road">
+          <h3>3-6个月</h3>
+          <p>看服务机器人小场景是否复用：便利店、展厅、商场、酒店能否从单店演示变成多点复制。</p>
+        </div>
+        <div class="road">
+          <h3>6-9个月</h3>
+          <p>看世界模型、VLA、机器人自学习框架是否从论文与视频进入开发者工具链。</p>
+        </div>
+        <div class="road">
+          <h3>9-12个月</h3>
+          <p>看家庭/个人机器人预售是否形成真实交付，尤其是隐私、遥操作、安全责任如何处理。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>行业信号表</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>信号</th>
+            <th>本周案例</th>
+            <th>说明了什么</th>
+            <th>新媒体可用角度</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>形态多元化</td>
+            <td>Genesis AI Eno</td>
+            <td>行业开始重视功能效率，不只追求完整人形。</td>
+            <td>《人形机器人一定要像人吗？》</td>
+          </tr>
+          <tr>
+            <td>零售服务落地</td>
+            <td>Galbot 机器人便利店</td>
+            <td>商业小场景成为服务机器人验证入口。</td>
+            <td>《机器人店员上岗第一天》</td>
+          </tr>
+          <tr>
+            <td>资本化提速</td>
+            <td>Coowa 酷哇 IPO 传闻</td>
+            <td>部署规模和收入开始成为资本叙事核心。</td>
+            <td>《机器人公司如何证明自己能赚钱》</td>
+          </tr>
+          <tr>
+            <td>自学习能力</td>
+            <td>Nvidia ENPIRE / Kairos / HALOMI</td>
+            <td>机器人研发从预设动作转向可学习、可迁移。</td>
+            <td>《机器人会不会自己练级？》</td>
+          </tr>
+          <tr>
+            <td>公共传播</td>
+            <td>机器人划龙舟</td>
+            <td>文化活动可以降低大众理解门槛。</td>
+            <td>《当传统节日遇到机器人》</td>
+          </tr>
+          <tr>
+            <td>就业争议</td>
+            <td>JD.com 配送自动化讨论</td>
+            <td>行业越落地，社会责任议题越重要。</td>
+            <td>《机器人是替代人，还是帮人换一种工作？》</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>给众擎新媒体的选题建议</h2>
+      <div class="grid-2">
+        <div>
+          <h3>短视频方向</h3>
+          <ul>
+            <li>《同样是机器人，为什么有的要腿，有的只要轮子？》</li>
+            <li>《机器人进入便利店前，必须先学会哪 5 件事？》</li>
+            <li>《从前空翻到上岗：人形机器人真正难在哪里？》</li>
+            <li>《机器人“自己学习”到底是什么意思？》</li>
+          </ul>
+        </div>
+        <div>
+          <h3>图文/长文方向</h3>
+          <ul>
+            <li>《Physical AI 一周观察：机器人行业从 Demo 走向交付》</li>
+            <li>《人形、轮式、轮腿式：下一代机器人形态路线图》</li>
+            <li>《机器人商业化的四个指标：部署数、收入、复购、数据闭环》</li>
+            <li>《为什么真实场景数据比单条爆款视频更重要？》</li>
+          </ul>
+        </div>
+      </div>
+      <div class="note">建议每周固定做一次“行业前瞻 + 竞品拆解”双栏目：前瞻栏目负责建立专业感，竞品栏目负责提高反应速度和选题敏感度。</div>
+    </section>
+
+    <section class="section">
+      <h2>信源说明</h2>
+      <p>本报告优先使用高关注度科技/财经媒体、机器人相关报道和近期研究论文。个别大众媒体报道用于捕捉公众传播热度，涉及融资、IPO、未来计划等内容均应以公司公告和监管文件为最终准绳。</p>
+      <ul class="sources">
+        <li><a href="https://www.wsj.com/tech/ai/softbank-backed-robot-maker-gears-up-for-hong-kong-ipo-sources-say-ef2c78a2">WSJ：Coowa 酷哇准备赴港 IPO</a></li>
+        <li><a href="https://www.ft.com/content/465635e2-633b-4311-afe5-9b3bff8c9240">Financial Times：京东配送岗位与机器人自动化</a></li>
+        <li><a href="https://www.theverge.com/ai-artificial-intelligence/951283/genesis-ai-humanoid-robot-eno">The Verge：Genesis AI Eno 机器人</a></li>
+        <li><a href="https://www.businessinsider.com/genesis-ai-unveils-robot-with-no-head-or-legs-2026-6">Business Insider：Genesis AI 的非传统人形路线</a></li>
+        <li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-reveals-ai-robots-that-taught-themselves-to-install-gpus-into-motherboards-video-shows-robot-solve-high-precision-tasks-like-installing-gpus-all-by-itself">Tom's Hardware：Nvidia ENPIRE 自学习机器人框架</a></li>
+        <li><a href="https://people.com/hong-kong-convenience-store-to-be-staffed-solely-by-a-humanoid-robot-11998112">People：Galbot 机器人便利店香港落地</a></li>
+        <li><a href="https://timesofindia.indiatimes.com/science/humanoid-robots-row-dragon-boats-at-chinas-dragon-boat-festival-in-a-remarkable-display-of-ai-and-robotics/articleshow/131902466.cms">Times of India：人形机器人划龙舟公共展示</a></li>
+        <li><a href="https://arxiv.org/abs/2606.16533">arXiv：Kairos 世界模型栈</a></li>
+        <li><a href="https://arxiv.org/abs/2606.18772">arXiv：HALOMI 人形机器人操作学习</a></li>
+        <li><a href="https://arxiv.org/abs/2606.17833">arXiv：HumanoidArena 全身学习基准</a></li>
+        <li><a href="https://arxiv.org/abs/2606.16696">arXiv：VENOM 跨本体运动跟踪</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
